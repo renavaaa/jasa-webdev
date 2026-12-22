@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jasa pembuatan landing page UMKM Samarinda</title>
+<meta name="description" content="Landing page satu halaman untuk usaha lokal Samarinda. Naskah disunting, klaim diperiksa, tombol WhatsApp siap. Mulai Rp 500.000, selesai 2 sampai 4 hari.">
+<meta property="og:title" content="Jasa pembuatan landing page UMKM Samarinda">
+<meta property="og:description" content="Landing page satu halaman untuk usaha lokal Samarinda. Mulai Rp 500.000, selesai 2 sampai 4 hari.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Archivo:wght@400;500;600&family=Archivo+Narrow:wght@600&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · shape: Marched List · genre: editorial · theme: Solstice (deal 1/3, seed halaman-jasa-pembuatan-untuk-c821·b52030d2·2026-12-22·r0) · job: hire · draw: seed
+ * hero: Stage, head over columns 1 to 6, the live page screenshot on 7 to 12 · nav: edge-aligned wordmark and one action · footer: colophon, wordmark over the links · imagery: real screenshots of built pages · signature: the live client page shown at full height beside the offer · solstice: long-light
+ * axes: light/high-contrast-serif/warm · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P_ H_ E_ S_ R_ V_ · weakest: proof, answered by leading with the one live page and labelling the other three honestly */
+@import url("./tokens.css");
+@import url("./base.css");
+
+/* layout */
+.section { padding-block: var(--section-gap-l); min-height: 100vh; min-height: 100svh; display: grid; align-content: center; }
+.section > .container { width: 100%; }
+.section--tight { padding-block: var(--space-3xl); }
+.rule-top { border-top: var(--rule-bar) solid var(--color-ink); }
+.band { background: var(--color-paper-2); }
+.band--ink { background: var(--color-ink); color: var(--color-paper); padding-block: var(--section-gap); min-height: 100vh; min-height: 100svh; display: grid; align-content: center; }
+#tanya { padding-bottom: var(--section-gap-l); }
+#tanya .faq { max-width: 62ch; }
+
+/* nav */
+.masthead { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-lg); padding-block: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.wordmark { white-space: nowrap; font-family: var(--font-display); font-size: var(--text-lg); letter-spacing: var(--tracking-display); text-decoration: none; color: var(--color-ink); }
+.wordmark:hover { color: var(--color-accent); }
+.masthead nav { display: flex; gap: var(--space-lg); align-items: baseline; }
+.masthead nav a { font: 500 var(--text-sm) var(--font-body); color: var(--color-ink-2); text-decoration: none; }
+.masthead nav a:hover { color: var(--color-accent); text-decoration: underline; text-underline-offset: 0.3em; }
+
+/* hero */
+.hero { display: grid; grid-template-columns: minmax(0,5fr) minmax(0,6fr); gap: var(--space-2xl); align-items: center; padding-block: var(--space-3xl) var(--space-2xl); }
+.hero h1 { font-size: var(--text-display); max-width: 14ch; }
+.hero .lead { margin-block: var(--space-lg) var(--space-xl); }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-lg); }
+.btn { display: inline-flex; align-items: center; padding: var(--space-md) var(--space-xl); border: 0; border-radius: var(--radius-pill); background: var(--color-accent); color: var(--color-accent-ink); font: 600 var(--text-sm)/1 var(--font-outlier); text-decoration: none; transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out); }
+.btn:hover { background: color-mix(in oklab, var(--color-accent) 86%, var(--color-ink)); transform: translateY(-1px); }
+.btn:active { transform: translateY(0); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.btn:disabled, .btn[aria-disabled="true"] { background: var(--color-paper-3); color: var(--color-muted); cursor: not-allowed; transform: none; }
+.link-price { font: 600 var(--text-sm) var(--font-outlier); color: var(--color-ink); text-decoration: none; border-bottom: var(--rule-bar) solid var(--color-ink); padding-bottom: var(--space-2xs); }
+.link-price:hover { color: var(--color-accent); border-bottom-color: var(--color-accent); }
+.link-price:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.btn-quiet { display: inline-flex; align-items: center; min-height: 48px; background: none; color: var(--color-ink); padding: var(--space-sm) 0 var(--space-xs); border-bottom: var(--rule-bar) solid var(--color-ink); border-radius: 0; }
+.btn-quiet:hover { background: none; color: var(--color-accent); border-bottom-color: var(--color-accent); transform: none; }
+.hero-note { margin-top: var(--space-lg); font: 600 var(--text-xs) var(--font-outlier); color: var(--color-muted); }
+
+.proof-frame { position: relative; }
+.proof-frame img { width: 100%; height: auto; border: var(--rule-hair) solid color-mix(in oklab, var(--color-ink) 14%, transparent); }
+.proof-frame figcaption { margin-top: var(--space-sm); font: 600 var(--text-xs) var(--font-outlier); color: var(--color-muted); display: flex; justify-content: space-between; gap: var(--space-md); }
+.proof-frame figcaption a { color: var(--color-ink-2); }
+
+/* work grid */
+.work-head { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: var(--space-2xl); align-items: end; padding-top: var(--space-lg); }
+.work-head p { color: var(--color-muted); max-width: 44ch; }
+.work { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: var(--space-xl) var(--space-2xl); margin-top: var(--space-xl); }
+.card { display: grid; gap: var(--space-md); align-content: start; }
+.card figure { margin: 0; }
+.card--feature { grid-column: 1 / -1; grid-template-columns: minmax(0,1fr) minmax(0,300px); gap: var(--space-2xl); align-items: center; padding: var(--space-xl) 0 var(--space-2xl); border-top: var(--rule-hair) solid var(--color-rule); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.card--feature figure { justify-self: end; width: min(100%,300px); }
+.card--feature figure img { width: 100%; height: auto; }
+.feat-facts { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: var(--space-md); margin: var(--space-lg) 0; padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); }
+.feat-facts dt { font: 600 var(--text-xs) var(--font-outlier); color: var(--color-muted); }
+.feat-facts dd { margin: 0; font-size: var(--text-sm); color: var(--color-ink); }
+.card--feature figure img { border: var(--rule-hair) solid color-mix(in oklab, var(--color-ink) 14%, transparent); }
+.card img { width: 100%; height: auto; border: var(--rule-hair) solid color-mix(in oklab, var(--color-ink) 14%, transparent); }
+.card h3 { font-size: var(--text-title); }
+.card p { color: var(--color-ink-2); font-size: var(--text-md); }
+.card .status { font: 600 var(--text-xs) var(--font-outlier); color: var(--color-muted); }
+.card .status--live { color: var(--color-accent); }
+.card a.ext { font: 500 var(--text-sm) var(--font-body); color: var(--color-ink); text-decoration: underline; text-underline-offset: 0.18em; }
+.card a.ext:hover { color: var(--color-accent); }
+
+/* list rows */
+.rows { display: grid; margin-top: var(--space-lg); }
+.row { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.6fr); gap: var(--space-xl); padding-block: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); align-items: baseline; }
+.row:last-child { border-bottom: var(--rule-hair) solid var(--color-rule); }
+.row dt { font: 600 var(--text-sm) var(--font-outlier); color: var(--color-ink); }
+.row dd { margin: 0; color: var(--color-ink-2); max-width: 60ch; }
+
+/* price */
+.price-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: var(--space-2xl); align-items: start; }
+.well { background: var(--color-paper-2); border: var(--rule-bar) solid var(--color-ink); outline: var(--rule-hair) solid var(--color-gold); outline-offset: -7px; box-shadow: var(--shadow-card); padding: var(--space-xl); }
+.price-figure { font-variant-numeric: tabular-nums; font-family: var(--font-display); font-size: var(--text-display-s); line-height: 1; letter-spacing: var(--tracking-display); }
+.price-figure small { display: block; font: 600 var(--text-xs) var(--font-outlier); color: var(--color-muted); margin-bottom: var(--space-sm); letter-spacing: 0; }
+.price-strike { font: 600 var(--text-sm) var(--font-outlier); color: var(--color-muted); margin-top: var(--space-sm); }
+.price-list { list-style: none; padding: 0; margin: var(--space-lg) 0 0; display: grid; gap: var(--space-xs); }
+.price-list li { font-size: var(--text-sm); color: var(--color-ink-2); padding-left: var(--space-md); position: relative; }
+.price-list li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 6px; height: 6px; background: var(--color-gold); }
+.price-list li.no::before { background: var(--color-rule); }
+.price-list li.no { color: var(--color-muted); }
+h2 + .sub { margin-top: var(--space-md); color: var(--color-muted); max-width: 46ch; }
+
+/* steps */
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: var(--space-xl); margin-top: var(--space-xl); }
+.step { border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-md); }
+.step b { display: block; font: 600 var(--text-xs) var(--font-outlier); color: var(--color-accent); margin-bottom: var(--space-xs); }
+.step h3 { font-size: var(--text-title); margin-bottom: var(--space-xs); }
+.step p { font-size: var(--text-sm); color: var(--color-ink-2); }
+
+/* faq */
+.faq-wrap { display: grid; grid-template-columns: minmax(0,3fr) minmax(0,6fr); gap: var(--space-2xl); align-items: start; margin-top: var(--space-lg); }
+.faq { margin: 0; }
+.faq details { border-top: var(--rule-hair) solid var(--color-rule); }
+.faq details:last-of-type { border-bottom: var(--rule-hair) solid var(--color-rule); }
+.faq summary { cursor: pointer; padding-block: var(--space-lg); font-family: var(--font-display); font-size: var(--text-lg); line-height: 1.25; list-style: none; display: flex; justify-content: space-between; gap: var(--space-md); align-items: baseline; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-family: var(--font-outlier); font-weight: 600; color: var(--color-accent); }
+.faq details[open] summary::after { content: "−"; }
+.faq summary:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.faq p { padding-bottom: var(--space-lg); max-width: 62ch; color: var(--color-ink-2); font-size: var(--text-md); }
+
+/* close */
+.close { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,0.9fr); gap: var(--space-2xl); align-items: end; }
+.close h2 { color: var(--color-paper); }
+.close p { color: color-mix(in oklab, var(--color-paper) 78%, var(--color-ink)); max-width: 40ch; }
+.btn--inverse { background: var(--color-paper); color: var(--color-ink); }
+.btn--inverse:hover { background: var(--color-gold-2); transform: translateY(-1px); }
+.btn--inverse:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 3px; }
+.close-actions { display: grid; gap: var(--space-md); justify-items: start; }
+.close .btn-quiet { color: var(--color-paper); border-bottom-color: color-mix(in oklab, var(--color-paper) 45%, transparent); }
+.close .btn-quiet:hover { color: var(--color-gold); border-bottom-color: var(--color-gold); }
+.fill-note { font: 600 var(--text-xs) var(--font-outlier); color: var(--color-gold); }
+
+/* footer */
+.colophon { display: flex; flex-wrap: wrap; gap: var(--space-md) var(--space-xl); justify-content: space-between; align-items: baseline; padding-block: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); }
+.colophon p { font: 600 var(--text-xs) var(--font-outlier); color: var(--color-muted); }
+.colophon nav { display: flex; flex-wrap: wrap; gap: var(--space-lg); }
+.colophon nav a { font: 500 var(--text-sm) var(--font-body); color: var(--color-ink-2); text-decoration: none; }
+.colophon nav a:hover { color: var(--color-accent); text-decoration: underline; text-underline-offset: 0.3em; }
+
+@media (max-width: 60rem) {
+  .section, .band--ink { min-height: 0; display: block; }
+  .hero { grid-template-columns: minmax(0,1fr); gap: var(--space-xl); padding-block: var(--space-2xl) var(--space-xl); }
+  .hero h1 { max-width: 18ch; }
+  .work-head, .work, .price-grid, .close { grid-template-columns: minmax(0,1fr); }
+  .work { gap: var(--space-2xl); }
+  .steps { grid-template-columns: minmax(0,1fr); gap: var(--space-lg); }
+  .row { grid-template-columns: minmax(0,1fr); gap: var(--space-2xs); }
+  .close { gap: var(--space-xl); }
+  .faq-wrap { grid-template-columns: minmax(0,1fr); gap: var(--space-md); }
+  .card--feature { grid-template-columns: minmax(0,1fr); gap: var(--space-lg); padding-block: var(--space-lg) var(--space-xl); }
+  .card--feature figure { justify-self: start; width: min(100%,240px); }
+  .feat-facts { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+}
+@media (max-width: 40rem) {
+  .masthead { gap: var(--space-md); }
+  .masthead nav { gap: var(--space-md); }
+  .masthead nav a:first-child, .masthead nav a:nth-child(3) { display: none; }
+  .wordmark { font-size: var(--text-md); }
+  .price-figure { font-size: var(--text-2xl); }
+  .well { padding: var(--space-lg); }
+  .feat-facts { grid-template-columns: minmax(0,1fr); gap: var(--space-2xs); }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="masthead">
+    <a class="wordmark" href="#atas">Renaldi Ananda</a>
+    <nav aria-label="Navigasi utama">
+      <a href="#syarat">Isi paket</a>
+      <a href="#harga">Harga</a>
+      <a href="#tanya">Tanya</a>
+      <a href="#kontak">WhatsApp</a>
+    </nav>
+  </header>
+</div>
+
+<main id="atas">
+  <div class="container">
+    <section class="hero">
+      <div>
+        <h1>Satu halaman, dibuat selesai.</h1>
+        <p class="lead">Halaman untuk usaha lokal Samarinda. Naskah disunting, klaim diperiksa.</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://wa.me/62812XXXXXXXX?text=Halo%2C%20saya%20mau%20tanya%20soal%20pembuatan%20landing%20page">Tanya lewat WhatsApp</a>
+          <a class="link-price" href="#harga">Lihat harga</a>
+        </div>
+        <p class="hero-note">Tiga klien pertama Rp 500.000, setelah itu Rp 900.000.</p>
+      </div>
+      <figure class="proof-frame">
+        <img src="assets/defni-desktop.webp" width="1100" height="739" alt="Beranda defnistudio.my.id: judul besar, tombol booking WhatsApp, dan daftar layanan nail art" fetchpriority="high">
+        <figcaption>
+          <span>defnistudio.my.id, live di domain sendiri</span>
+          <a href="https://defnistudio.my.id/" target="_blank" rel="noreferrer">Buka halaman</a>
+        </figcaption>
+      </figure>
+    </section>
+  </div>
+
+  <section class="section rule-top" id="karya">
+    <div class="container">
+      <div class="work-head">
+        <div>
+          <h2>Yang sudah jadi, bukan gambar contoh.</h2>
+          <p>Semuanya bisa kamu buka sekarang.</p>
+        </div>
+      </div>
+      <div class="work">
+        <article class="card card--feature">
+          <div>
+            <p class="status status--live">Klien, live di domain sendiri</p>
+            <h3>Defni Studio Nailart</h3>
+            <p>Studio nail art di Samarinda. Pricelist resmi, galeri enam karya dengan pembesaran foto, alamat, FAQ, dan enam tombol WhatsApp dengan pesan berbeda. Satu file HTML, dibuka di ponsel di bawah satu detik.</p>
+            <dl class="feat-facts">
+              <div><dt>Dibuat</dt><dd>3 hari kerja</dd></div>
+              <div><dt>Domain</dt><dd>defnistudio.my.id</dd></div>
+              <div><dt>Berat halaman</dt><dd>58 KB, tanpa framework</dd></div>
+            </dl>
+            <a class="ext" href="https://defnistudio.my.id/" target="_blank" rel="noreferrer">defnistudio.my.id</a>
+          </div>
+          <figure><img src="assets/defni-phone.webp" width="390" height="1120" alt="Tampilan defnistudio.my.id di layar ponsel: judul, tombol booking WhatsApp, dan kartu logo" loading="lazy"></figure>
+        </article>
+        <article class="card">
+          <figure><img src="assets/inggris.webp" width="1000" height="700" alt="Aplikasi Belajar Inggris: kartu pelajaran harian, tiga menu, dan daftar kurikulum" loading="lazy"></figure>
+          <p class="status">Proyek sendiri, live</p>
+          <h3>Belajar Inggris</h3>
+          <p>Aplikasi belajar bahasa Inggris, kurikulum A1 sampai C1, 109 pelajaran. Bisa dipakai tanpa koneksi.</p>
+          <a class="ext" href="https://renavaaa.github.io/belajar-inggris/" target="_blank" rel="noreferrer">Coba aplikasinya</a>
+        </article>
+        <article class="card">
+          <figure><img src="assets/senslab.webp" width="1000" height="700" alt="SensLab: konverter sensitivitas dengan kolom game, DPI, dan sens beserta hasil eDPI" loading="lazy"></figure>
+          <p class="status">Proyek sendiri, live</p>
+          <h3>SensLab</h3>
+          <p>Konverter sensitivitas mouse antar sepuluh game FPS, plus latihan bidik di browser.</p>
+          <a class="ext" href="https://renavaaa.github.io/senslab/" target="_blank" rel="noreferrer">Coba SensLab</a>
+        </article>
+        <article class="card">
+          <figure><img src="assets/ruang.webp" width="1000" height="700" alt="Ruang: halaman beranda aplikasi catatan keuangan dengan label demo interaktif" loading="lazy"></figure>
+          <p class="status">Demo, data contoh</p>
+          <h3>Ruang</h3>
+          <p>Pencatat keuangan pribadi. Versi publik memakai data contoh, jadi saya tulis demo.</p>
+          <a class="ext" href="https://www.ruangkeuangan.my.id/" target="_blank" rel="noreferrer">Lihat demonya</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" id="syarat">
+    <div class="container">
+      <h2>Apa yang kamu terima.</h2>
+      <p class="sub">Satu halaman, satu tombol. Tidak ada dashboard yang tidak kamu pakai.</p>
+      <dl class="rows">
+        <div class="row">
+          <dt>Halaman</dt>
+          <dd>Diuji di ponsel 360 piksel dan di layar besar. Tanpa WordPress.</dd>
+        </div>
+        <div class="row">
+          <dt>Naskah</dt>
+          <dd>Judul, penjelasan layanan, dan FAQ disunting.</dd>
+        </div>
+        <div class="row">
+          <dt>Pemeriksaan klaim</dt>
+          <dd>Dicocokkan dengan sumbernya. Yang tidak ada sumbernya dihapus.</dd>
+        </div>
+        <div class="row">
+          <dt>Tombol WhatsApp</dt>
+          <dd>Menempel di layar ponsel, pesan sudah terisi.</dd>
+        </div>
+        <div class="row">
+          <dt>Harga, alamat, jam buka</dt>
+          <dd>Dari data yang kamu berikan. Saya tidak mengarang tarif.</dd>
+        </div>
+        <div class="row">
+          <dt>Domain dan HTTPS</dt>
+          <dd>Dibeli atas namamu. Kalau berhenti, tetap milikmu.</dd>
+        </div>
+        <div class="row">
+          <dt>Dua revisi</dt>
+          <dd>Dua perubahan dalam tujuh hari. Berikutnya Rp 50.000.</dd>
+        </div>
+        <div class="row">
+          <dt>Garansi 14 hari</dt>
+          <dd>Tautan mati atau gambar rusak: diperbaiki tanpa biaya.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="harga">
+    <div class="container">
+      <h2>Harga di depan.</h2>
+      <p class="sub">Tidak ada biaya yang muncul di akhir.</p>
+      <div class="price-grid" style="margin-top: var(--space-xl);">
+        <div class="well">
+          <p class="price-figure"><small>Landing page</small>Rp 500.000</p>
+          <p class="price-strike">Normal Rp 900.000 setelah tiga klien.</p>
+          <ul class="price-list">
+            <li>Satu halaman, diuji di ponsel dan desktop</li>
+            <li>Naskah disunting dan klaim diperiksa</li>
+            <li>Tombol WhatsApp, harga, alamat, jam buka</li>
+            <li>Domain diarahkan dan HTTPS aktif</li>
+            <li>Dua revisi dan garansi 14 hari</li>
+            <li class="no">Tidak termasuk: domain, foto stok, iklan, artikel bulanan, keranjang belanja</li>
+          </ul>
+        </div>
+        <div>
+          <dl class="rows" style="margin-top:0;">
+            <div class="row">
+              <dt>Biaya domain</dt>
+              <dd>.my.id Rp 3.000 tahun pertama, lalu Rp 22.000 sampai Rp 35.000.</dd>
+            </div>
+            <div class="row">
+              <dt>Halaman tambahan</dt>
+              <dd>Rp 250.000 per halaman.</dd>
+            </div>
+            <div class="row">
+              <dt>Perbaiki halaman lama</dt>
+              <dd>Rp 400.000, tanpa desain ulang.</dd>
+            </div>
+            <div class="row">
+              <dt>Cara bayar</dt>
+              <dd>Setengah di awal, setengah saat serah terima.</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" id="cara">
+    <div class="container">
+      <h2>Tiga langkah.</h2>
+      <div class="steps">
+        <div class="step">
+          <b>Langkah satu</b>
+          <h3>Kamu kirim bahan</h3>
+          <p>Nama usaha, layanan, harga, alamat, jam buka, nomor WhatsApp, tiga foto.</p>
+        </div>
+        <div class="step">
+          <b>Langkah dua</b>
+          <h3>Saya kirim versi pertama</h3>
+          <p>Dua sampai tiga hari kemudian, berupa tautan.</p>
+        </div>
+        <div class="step">
+          <b>Langkah tiga</b>
+          <h3>Revisi, lalu live</h3>
+          <p>Dua perubahan. Setelah lunas, domain dibeli atas namamu.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="tanya">
+    <div class="container">
+      <div class="faq-wrap">
+        <h2>Yang biasanya ditanya.</h2>
+        <div class="faq">
+        <details>
+          <summary>Bedanya apa dengan yang Rp 300.000?</summary>
+          <p>Di harga itu isinya kamu siapkan. Di sini naskahnya disunting.</p>
+        </details>
+        <details>
+          <summary>Bisa buat toko online dengan keranjang?</summary>
+          <p>Belum. Yang saya buat halaman yang mengarahkan orang chat WhatsApp.</p>
+        </details>
+        <details>
+          <summary>Bisa saya ubah sendiri setelah jadi?</summary>
+          <p>Bisa, untuk teks dan foto. Sesudah tujuh hari, Rp 50.000 per putaran.</p>
+        </details>
+        <details>
+          <summary>Kapan halaman bisa dipakai?</summary>
+          <p>Dua sampai empat hari kerja setelah bahan lengkap.</p>
+        </details>
+        <details>
+          <summary>Siapa yang mengerjakan?</summary>
+          <p>Saya sendiri, di Samarinda. AI membantu menulis kode; arah dan pengujian saya kerjakan sendiri.</p>
+        </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band--ink" id="kontak">
+    <div class="container close">
+      <div>
+        <h2>Punya usaha yang orang cari di Google tapi tidak ketemu?</h2>
+        <p>Kirim nama usahamu. Saya balas dengan satu contoh yang paling mirip.</p>
+      </div>
+      <div class="close-actions">
+        <a class="btn btn--inverse" href="https://wa.me/62812XXXXXXXX?text=Halo%2C%20saya%20mau%20tanya%20soal%20pembuatan%20landing%20page">Chat WhatsApp</a>
+        <a class="btn-quiet" href="mailto:emailkamu@contoh.com">Email</a>
+        <p class="fill-note">Ganti nomor WhatsApp dan email sebelum dipakai.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="container">
+  <footer class="colophon">
+    <p>Renaldi Ananda, Samarinda. Dikerjakan sendiri.</p>
+    <nav aria-label="Tautan lain">
+      <a href="https://defnistudio.my.id/" target="_blank" rel="noreferrer">Contoh kerja</a>
+      <a href="https://github.com/renavaaa" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="https://wa.me/62812XXXXXXXX">WhatsApp</a>
+    </nav>
+  </footer>
+</div>
+</body>
+</html>
